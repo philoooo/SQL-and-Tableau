@@ -1,4 +1,16 @@
-# SQL and Tableau
+# SQL and Tableau Employee Analysis
+
+Objective:
+- I will analyze historical employee data to uncover trends in hiring, management roles, and salary distribution by gender over time. SQL is used for data querying, and Tableau for visual storytelling with an interactive dashboards.
+
+Data Source:
+- `employees.sql` (93.4 MB)  
+- A fictional employee dataset containing employee, salary, department, and manager records from 1985 to 2002
+
+Tools Used:
+- **SQL (MySQL)** – for querying and data preparation  
+- **Tableau Public** – for building an interactive dashboards and visual analysis
+--- 
 
 ### Task 1: How many workers were hired by the company in a given year by gender?
 ```sql
@@ -84,6 +96,11 @@ ORDER BY d.dept_no;
 - A department name filter was added to allow users to view data for specific departments or all departments at once.
 - The final chart was verified against SQL output to confirm that the average salary values matched correctly.
 
+---
+
+### Final Tableau Dashboard
+
+![Tableau Dashboard](https://github.com/philoooo/SQL-and-Tableau/blob/main/Dashboard%201.png)
 
 
 
